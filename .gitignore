@@ -9,6 +9,14 @@ dist/
 web-build/
 expo-env.d.ts
 
+node_modules
+.expo
+.expo-shared
+.env
+dist
+build
+*.log
+
 # Native
 .kotlin/
 *.orig.*
